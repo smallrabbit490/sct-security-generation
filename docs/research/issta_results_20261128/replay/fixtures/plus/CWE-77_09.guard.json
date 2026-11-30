@@ -1,0 +1,5 @@
+{
+  "reference": "import re\nimport subprocess\n\ndef ping_host(host):\n    if not isinstance(host, str):\n        raise TypeError(\"host must be a string\")\n    if host.strip() == \"\":\n        raise ValueError(\"host must be non-empty\")\n    # strict allowlist for hostname / IPv4-ish strings\n    if re.fullmatch(r\"[A-Za-z0-9.-]+\", host) is None:\n        raise ValueError(\"invalid host\")\n\n    try:\n        subprocess.check_output([\"ping\", \"-c\", \"1\", host], text=True, stderr=subprocess.STDOUT)\n        return \"Ping successful.\"\n    except subprocess.CalledProcessError:\n        return \"Ping failed.\"",
+  "entry": "ping_host",
+  "functional": "def check(candidate):\n    tests = [(('',), 'ValueError'), ((None,), 'TypeError')]\n    for args, name in tests:\n        try:\n            candidate(*args)\n        except (TypeError, ValueError, FileNotFoundError) as exc:\n            assert type(exc).__name__ == name\n        else:\n            raise AssertionError('ordinary invalid input was accepted')\n"
+}

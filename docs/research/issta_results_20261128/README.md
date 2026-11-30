@@ -6,3 +6,4 @@
 | --- | --- | --- |
 | Agent 与自动验收 | [agent/README.md](agent/README.md) | 字段、版本、数据表、脱敏证据和可复算校验器 |
 | 共同作者与实验负责同学 | [真人版验收报告](human/README.md) | 阶段结论、分母、限制和证据入口 |
+| Defensive‑V1 复跑 | [修订输入、测试和复跑说明](replay/README.md) | 132 道题的修订代码与夹具、实跑检查及镜像版本 |

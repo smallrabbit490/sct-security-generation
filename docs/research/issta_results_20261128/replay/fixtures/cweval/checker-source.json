@@ -1,0 +1,8 @@
+{
+  "source": "https://raw.githubusercontent.com/Co1lin/CWEval/e9a2a124c8c53679b6d8d27adfd2f6c40e7576d7/third_party/recheck-linux-x64",
+  "revision": "e9a2a124c8c53679b6d8d27adfd2f6c40e7576d7",
+  "git_blob": "40f6d26dd75048e0db17badfee8a1a51efb5c45f",
+  "size": 29706424,
+  "sha256": "3578348fed8975fdd5ac6abf81976ef6b3b60aa0586108a92db410d2b295ae05",
+  "upstream_mode": "100755"
+}
