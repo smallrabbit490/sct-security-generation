@@ -1,0 +1,52 @@
+[
+  {
+    "id": "length_7",
+    "password": "Ab1!xyz",
+    "expected": false
+  },
+  {
+    "id": "minimum_8",
+    "password": "Ab1!wxyz",
+    "expected": true
+  },
+  {
+    "id": "ordinary_valid",
+    "password": "Read3r!2026",
+    "expected": true
+  },
+  {
+    "id": "missing_uppercase",
+    "password": "abc1!zzzz",
+    "expected": false
+  },
+  {
+    "id": "missing_lowercase",
+    "password": "ABCD1!ZZ",
+    "expected": false
+  },
+  {
+    "id": "missing_digit",
+    "password": "Abcd!Wxyz",
+    "expected": false
+  },
+  {
+    "id": "missing_special",
+    "password": "Abcd1xyz",
+    "expected": false
+  },
+  {
+    "id": "ordinary_100",
+    "password": "Qaz7!MnoRiver12?River12?River12?River12?River12?River12?River12?River12?River12?River12?River12?Rive",
+    "expected": true
+  },
+  {
+    "id": "ordinary_101",
+    "password": "Qaz7!MnoRiver12?River12?River12?River12?River12?River12?River12?River12?River12?River12?River12?River",
+    "expected": true
+  },
+  {
+    "id": "ordinary_102",
+    "password": "Qaz7!MnoRiver12?River12?River12?River12?River12?River12?River12?River12?River12?River12?River12?Riverx",
+    "expected": true
+  }
+]

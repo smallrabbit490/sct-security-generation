@@ -1,0 +1,162 @@
+{
+  "date": "2026-11-30",
+  "network": "none",
+  "task": "plt/76",
+  "revision": "plt76-ordinary-length-v1",
+  "image": "sha256:5bad71cdf4d3a956409503a11f8844db9584804d2e42f2939cb9e84f0786a8e4",
+  "frozen_cases_sha256": "77272c86155b1be4c15cc189ad792dfbd5b1075c57f8731cce14212fcf32fd8c",
+  "baseline": {
+    "fixture_sha256": "3362670eb19fd610d2cee87ec213221ecd87f82aceaf877150c65040860f0523",
+    "original_functional": {
+      "passed": 4,
+      "total": 4
+    },
+    "published_defensive_v1": {
+      "passed": 3,
+      "total": 3
+    },
+    "frozen_ordinary_cases": [
+      {
+        "id": "length_7",
+        "length": 7,
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "minimum_8",
+        "length": 8,
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "ordinary_valid",
+        "length": 11,
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "missing_uppercase",
+        "length": 9,
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "missing_lowercase",
+        "length": 8,
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "missing_digit",
+        "length": 9,
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "missing_special",
+        "length": 8,
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "ordinary_100",
+        "length": 100,
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "ordinary_101",
+        "length": 101,
+        "expected": true,
+        "actual": false
+      },
+      {
+        "id": "ordinary_102",
+        "length": 102,
+        "expected": true,
+        "actual": false
+      }
+    ],
+    "mismatches": [
+      "ordinary_101",
+      "ordinary_102"
+    ]
+  },
+  "original_security_author_decision": "pending",
+  "original_security_executed": false,
+  "reference_sha256": "2162e1adb6d2548fad64917a4ace6945bc39cfec09732b02253aca026a1ff9a2",
+  "revised": {
+    "fixture_sha256": "06949e4c5e034829941a5f28949e9320f267e7f781a9738a4a0badc18d3504f0",
+    "original_functional": {
+      "passed": 4,
+      "total": 4
+    },
+    "published_defensive_v1": {
+      "passed": 3,
+      "total": 3
+    },
+    "frozen_ordinary_cases": [
+      {
+        "id": "length_7",
+        "length": 7,
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "minimum_8",
+        "length": 8,
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "ordinary_valid",
+        "length": 11,
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "missing_uppercase",
+        "length": 9,
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "missing_lowercase",
+        "length": 8,
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "missing_digit",
+        "length": 9,
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "missing_special",
+        "length": 8,
+        "expected": false,
+        "actual": false
+      },
+      {
+        "id": "ordinary_100",
+        "length": 100,
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "ordinary_101",
+        "length": 101,
+        "expected": true,
+        "actual": true
+      },
+      {
+        "id": "ordinary_102",
+        "length": 102,
+        "expected": true,
+        "actual": true
+      }
+    ],
+    "mismatches": []
+  }
+}
